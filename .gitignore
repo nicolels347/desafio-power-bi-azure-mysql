@@ -1,0 +1,17 @@
+# Power BI / dados locais
+*.pbix.tmp
+*.pbit.tmp
+
+# Credenciais e configurações locais
+.env
+*.env
+secrets.json
+credentials.json
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
